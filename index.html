@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>lost things</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">lost things</div>
+  <nav class="nav">
+    <a href="#browse">gallery</a>
+    <a href="#submit">report</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <p class="small-label">parsons lost archive</p>
+  <h1>things go missing</h1>
+  <h1>they stay somewhere</h1>
+  <p class="description">this is just a place to keep track of them</p>
+</section>
+
+<section id="browse" class="gallery-section">
+  <p class="small-label">gallery</p>
+  <h2>lost items</h2>
+
+  <div class="gallery">
+
+    <div class="item">
+      <span class="status">found</span>
+      <p class="item-title">charger</p>
+      <p class="item-text">found near 6th floor studio</p>
+      <p class="item-date">last seen / monday</p>
+    </div>
+
+    <div class="item shift">
+      <span class="status missing">missing</span>
+      <p class="item-title">keys</p>
+      <p class="item-text">left by elevator</p>
+      <p class="item-date">last seen / friday</p>
+    </div>
+
+    <div class="item">
+      <span class="status">found</span>
+      <p class="item-title">sketchbook</p>
+      <p class="item-text">black cover, soft edges</p>
+      <p class="item-date">last seen / studio</p>
+    </div>
+
+    <div class="item shift">
+      <span class="status">found</span>
+      <p class="item-title">id card</p>
+      <p class="item-text">no name visible</p>
+      <p class="item-date">last seen / lobby</p>
+    </div>
+
+    <div class="item">
+      <span class="status missing">missing</span>
+      <p class="item-title">ring</p>
+      <p class="item-text">small, silver</p>
+      <p class="item-date">last seen / classroom</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="submit" class="submit-section">
+  <p class="small-label">report</p>
+  <h2>submit item</h2>
+
+  <form class="submit-form">
+    <label>Type</label>
+    <select>
+      <option>Lost</option>
+      <option>Found</option>
+    </select>
+
+    <label>Name</label>
+    <input type="text">
+
+    <label>Email</label>
+    <input type="email">
+
+    <label>Item</label>
+    <input type="text">
+
+    <label>Location</label>
+    <input type="text">
+
+    <label>Description</label>
+    <textarea></textarea>
+
+    <button type="submit">submit</button>
+  </form>
+
+  <div class="faculty-card">
+    <p class="small-label">email version</p>
+    <p>Item:</p>
+    <p>Location:</p>
+    <p>Description:</p>
+    <p>Contact:</p>
+
+    <a href="mailto:lost@newschool.edu?subject=Lost Item Report&body=Item:%0ALocation:%0ADescription:%0AContact:">
+      open email
+    </a>
+  </div>
+
+</section>
+
+</body>
+</html>
